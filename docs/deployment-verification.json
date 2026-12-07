@@ -1,0 +1,39 @@
+{
+  "observedDate": "2026-12-07",
+  "timezone": "Asia/Seoul",
+  "repository": "hslcrb/hanbom-redirect308",
+  "visibility": "public",
+  "license": "GPL-3.0-or-later",
+  "pullRequest": "https://github.com/hslcrb/hanbom-redirect308/pull/1",
+  "pullRequestState": "merged",
+  "sourceCommit": "2cc16d4c679d4af71bd15b1fd9a0f2f5e609124b",
+  "automaticBuild": {
+    "id": "bc1800b3-43ed-4ad0-ab63-7be9b1a7866a",
+    "source": "push_event",
+    "branch": "main",
+    "outcome": "success",
+    "completedAt": "2026-12-07T15:32:53.324+09:00",
+    "buildCommand": "npm run check && npm run audit && npm run build",
+    "deployCommand": "npm run deploy",
+    "force": false,
+    "workerVersion": "1f0ca20b-77fa-440e-a70e-68a3f34560a5"
+  },
+  "verification": {
+    "unitTests": { "total": 8, "passed": 8, "failed": 0 },
+    "npmAuditVulnerabilities": 0,
+    "liveSmokeChecks": { "total": 4, "passed": 4 },
+    "httpsRedirectHostsVerified": 6,
+    "status": 308,
+    "location": "https://hanbom-h.goesw.kr/hanbom-h/main.do#",
+    "unsupportedMethodsStatus": 405,
+    "jamoAliasCompatibility": "experimental",
+    "workerSourceBytes": 1325,
+    "workerSourceSha256": "7cb83db8005f717cefdc0bf5dadd0a94370029ba2508c71bf13578ed857897bd"
+  },
+  "limits": [
+    "The four requested bare Korean domains have undelegated top-level domains and are not public DNS aliases.",
+    "All deployed aliases include rhee.life.",
+    "A successful HTTPS request does not establish support for compatibility-jamo hostnames in every client.",
+    "Results apply to the source commit and build identified above."
+  ]
+}
