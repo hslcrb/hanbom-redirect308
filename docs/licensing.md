@@ -2,8 +2,12 @@
 
 작성일: 2026-12-07 · 적용 식별자: `GPL-3.0-or-later`
 
-이 프로젝트는 사용자가 명시한 GPL 요청에 따라 GNU General Public License
-버전 3 또는 그 이후 버전을 적용합니다. [LICENSE](../LICENSE)에는 GPLv3
+이 프로젝트는 소스 코드와 구현 과정을 공개하여 누구나 학습·수정·재사용할 수
+있도록 GNU General Public License 버전 3 또는 그 이후 버전으로 배포합니다.
+작성자는 자신의 코드를 오픈소스로 나누는 것이 이 프로젝트의 목적임을 명확히
+했습니다. 코드뿐 아니라 테스트·배포 설정·개발기도 함께 공개합니다.
+
+[LICENSE](../LICENSE)에는 GPLv3
 전문을 변경 없이 넣었으며, [NOTICE](../NOTICE)에 프로젝트의 저작권 및
 적용 고지를 기재했습니다. 이 문서는 적용 범위를 설명하며 라이선스 원문을
 대체하거나 새로운 제한을 추가하지 않습니다.
@@ -40,7 +44,7 @@ Source)**입니다. 여기에는 상황에 따라 프로그램을 생성·설치
 - [GNU FAQ: 상업적 판매 허용](https://www.gnu.org/licenses/gpl-faq.html#DoesTheGPLAllowMoney)
 - [GNU FAQ: 웹사이트에서 사용하는 수정본](https://www.gnu.org/licenses/gpl-faq.html#UnreleasedMods)
 
-## 서버 운영자의 수정본까지 제공하게 하려면
+## 참고: 네트워크 서비스와 다른 GNU 라이선스
 
 GNU Affero General Public License v3, 즉 AGPLv3는 GPLv3와 구별되는
 라이선스입니다. AGPL §13은 수정한 프로그램이 네트워크를 통한 상호작용을
@@ -48,12 +52,9 @@ GNU Affero General Public License v3, 즉 AGPLv3는 GPLv3와 구별되는
 무료로 받을 수 있는 기회를 명확히 제공하도록 요구합니다. 상업·비상업 여부가
 그 조건을 나누는 기준은 아닙니다.
 
-따라서 “다른 사람이 이 코드를 수정한 뒤 서버에서만 운영하더라도 그 이용자에게
-수정본 소스를 제공하게 하고 싶다”는 목표에는 AGPLv3가 더 직접적으로 맞습니다.
-이번 프로젝트는 명시적으로 요청된 **GPLv3 계열**을 적용했으며, AGPL로 임의
-변경하지 않았습니다. 추후 변경 시에는 모든 관련 저작권자의 권한과 기존 배포본의
-라이선스를 확인해야 합니다. 기존에 부여된 적법한 이용 권한이 단순한 파일 교체로
-소급 철회되는 것은 아닙니다.
+이 차이는 네트워크 서비스를 운영하는 사람이 GNU 라이선스를 비교할 때 참고할
+사항입니다. 이 저장소에 실제로 적용되는 라이선스는 위에서 안내한
+**GPL-3.0-or-later**입니다.
 
 - [GNU: Why the Affero GPL](https://www.gnu.org/licenses/why-affero-gpl.html)
 - [GNU AGPLv3 전문: §13](https://www.gnu.org/licenses/agpl-3.0.html)

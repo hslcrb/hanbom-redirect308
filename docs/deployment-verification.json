@@ -19,9 +19,16 @@
     "workerVersion": "1f0ca20b-77fa-440e-a70e-68a3f34560a5"
   },
   "verification": {
-    "unitTests": { "total": 8, "passed": 8, "failed": 0 },
+    "unitTests": {
+      "total": 8,
+      "passed": 8,
+      "failed": 0
+    },
     "npmAuditVulnerabilities": 0,
-    "liveSmokeChecks": { "total": 4, "passed": 4 },
+    "liveSmokeChecks": {
+      "total": 4,
+      "passed": 4
+    },
     "httpsRedirectHostsVerified": 6,
     "status": 308,
     "location": "https://hanbom-h.goesw.kr/hanbom-h/main.do#",
@@ -35,5 +42,17 @@
     "All deployed aliases include rhee.life.",
     "A successful HTTPS request does not establish support for compatibility-jamo hostnames in every client.",
     "Results apply to the source commit and build identified above."
+  ],
+  "publicationIntent": "작성자의 코드를 누구나 읽고 배우고 수정하여 재사용할 수 있도록 오픈소스로 공개하고, 테스트·배포 설정·개발 과정도 함께 공유한다.",
+  "subsequentVerifiedBuilds": [
+    {
+      "sourceCommit": "6eb4dbd31140d6520bf4cdc42ac3ebf904e4cd4c",
+      "buildId": "59060efc-e967-48b6-adc6-fa478fb3c300",
+      "source": "push_event",
+      "branch": "main",
+      "outcome": "success",
+      "completedAt": "2026-12-07T15:35:13.652+09:00",
+      "scope": "Initial implementation final documentation commit"
+    }
   ]
 }
