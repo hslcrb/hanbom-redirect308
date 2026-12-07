@@ -1,0 +1,93 @@
+{
+  "schemaVersion": 1,
+  "observedOn": "2026-12-07",
+  "targetUrl": "https://hanbom-h.goesw.kr/hanbom-h/main.do",
+  "observation": "All six custom domains returned HTTPS 308 with the fixed Location on 2026-12-07. GET/HEAD, query manipulation and POST rejection smoke checks passed on the primary host. Jamo client compatibility remains experimental.",
+  "domains": [
+    {
+      "label": "dev.redirect.hanbom.rhee.life",
+      "hostname": "dev.redirect.hanbom.rhee.life",
+      "role": "primary",
+      "compatibility": "standard",
+      "routingStatus": "custom-domain-attached",
+      "tlsStatus": "https-verified",
+      "verifiedStatus": 308
+    },
+    {
+      "label": "한봄.rhee.life",
+      "hostname": "xn--4n3b585b.rhee.life",
+      "role": "alias",
+      "compatibility": "standard",
+      "routingStatus": "custom-domain-attached",
+      "tlsStatus": "https-verified",
+      "verifiedStatus": 308
+    },
+    {
+      "label": "한봄.고.rhee.life",
+      "hostname": "xn--4n3b585b.xn--299a.rhee.life",
+      "role": "alias",
+      "compatibility": "standard",
+      "routingStatus": "custom-domain-attached",
+      "tlsStatus": "https-verified",
+      "verifiedStatus": 308
+    },
+    {
+      "label": "한봄.고등학교.rhee.life",
+      "hostname": "xn--4n3b585b.xn--299a9h35rem0b.rhee.life",
+      "role": "alias",
+      "compatibility": "standard",
+      "routingStatus": "custom-domain-attached",
+      "tlsStatus": "https-verified",
+      "verifiedStatus": 308
+    },
+    {
+      "label": "한.봄.rhee.life",
+      "hostname": "xn--6q8b.xn--4n3b.rhee.life",
+      "role": "alias",
+      "compatibility": "standard",
+      "routingStatus": "custom-domain-attached",
+      "tlsStatus": "https-verified",
+      "verifiedStatus": 308
+    },
+    {
+      "label": "ㅎㅂ.ㄱ.rhee.life",
+      "hostname": "xn--5pdv.xn--ypd.rhee.life",
+      "role": "alias",
+      "compatibility": "experimental",
+      "compatibilityNote": "WHATWG URL/UTS #46 maps compatibility jamo to conjoining jamo. Strict IDNA2008 validators reject these labels; clients and certificate services may differ.",
+      "routingStatus": "custom-domain-attached",
+      "tlsStatus": "https-verified",
+      "verifiedStatus": 308
+    }
+  ],
+  "unsupportedBareDomains": [
+    {
+      "label": "한봄.고",
+      "hostname": "xn--4n3b585b.xn--299a",
+      "reason": "top-level-domain-not-delegated"
+    },
+    {
+      "label": "한봄.고등학교",
+      "hostname": "xn--4n3b585b.xn--299a9h35rem0b",
+      "reason": "top-level-domain-not-delegated"
+    },
+    {
+      "label": "한.봄",
+      "hostname": "xn--6q8b.xn--4n3b",
+      "reason": "top-level-domain-not-delegated"
+    },
+    {
+      "label": "ㅎㅂ.ㄱ",
+      "hostname": "xn--5pdv.xn--ypd",
+      "reason": "top-level-domain-not-delegated-and-idna-compatibility-risk"
+    }
+  ],
+  "sources": {
+    "rootZoneList": "https://data.iana.org/TLD/tlds-alpha-by-domain.txt",
+    "rootZoneListVersion": "2026120600",
+    "urlStandard": "https://url.spec.whatwg.org/#idna",
+    "idnaMappingTable": "https://www.unicode.org/Public/idna/latest/IdnaMappingTable.txt",
+    "idna2008": "https://www.rfc-editor.org/rfc/rfc5892.html#section-2.9",
+    "cloudflareCustomDomains": "https://developers.cloudflare.com/workers/configuration/routing/custom-domains/"
+  }
+}
