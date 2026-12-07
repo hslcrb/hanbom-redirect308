@@ -10,5 +10,5 @@
 - Use the Cloudflare CLI (`cf`) and the checked-in Build Output generator. Do not add GitHub Actions or a second deployment system.
 - Production deploys only from main through Cloudflare Workers Builds. Do not enable pull request deployments with production credentials.
 - Store credentials only in Cloudflare's managed build credentials. Never print or commit token values.
-- Run npm run check and npm run build before changing production. Run npm run smoke after deployment, and verify changed custom domains over HTTPS.
+- Run npm run check, npm run audit, and npm run build before changing production. Run npm run smoke after deployment, and verify changed custom domains over HTTPS.
 - Record implementation decisions, actual verification results, deployment limitations, and source references in docs/development/. Never report a planned or blocked action as completed.

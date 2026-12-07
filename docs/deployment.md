@@ -5,7 +5,7 @@
 - 저장소: `hslcrb/hanbom-redirect308`, 공개 저장소
 - Worker: `hanbom-redirect308`
 - 운영 브랜치: `main`
-- 빌드: `npm run check && npm run build`
+- 빌드: `npm run check && npm run audit && npm run build`
 - 배포: `npm run deploy`, 내부 명령 `cf deploy --prebuilt`
 - Node.js: `.node-version` 및 Workers Builds의 `NODE_VERSION=24.22.3`
 - GitHub Actions, 스케줄 폴링, 별도 배포 webhook 서버: 사용하지 않음
@@ -27,7 +27,7 @@ Worker는 이미 표준 ES 모듈이므로 TypeScript 변환이나 프론트엔�
 ## 새로 설치하는 운영자를 위한 절차
 
 1. 자신의 GitHub 저장소로 복제하고 도메인 목록을 자신의 소유 호스트로 교체합니다.
-2. `npm ci`, `npm run check`, `npm run build`를 실행합니다.
+2. `npm ci`, `npm run check`, `npm run audit`, `npm run build`를 실행합니다.
 3. `npm run deploy -- --dry-run`으로 결과를 확인합니다.
 4. 자신의 Cloudflare 계정으로 `npx cf auth login` 후 Worker를 배포합니다. CI에서는 Cloudflare가 관리하는 API 토큰을 사용합니다.
 5. Cloudflare Workers Builds에서 저장소를 연결하고 운영 브랜치를 `main`, 루트를 `/`, 빌드·배포 명령을 위 값으로 설정합니다.

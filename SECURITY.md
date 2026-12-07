@@ -25,7 +25,7 @@ CSP의 기본 리소스·폼·프레임 정책을 차단하고 `nosniff`, `X-Fra
 
 운영 코드에는 런타임 비밀값·데이터베이스·수집 기능이 없습니다. Cloudflare는 서비스를 제공하기 위해 네트워크 메타데이터를 처리할 수 있습니다. Worker 관측 기능은 10% 샘플링을 사용하고, 쿼리 문자열을 지우며, 자동 invocation 로그를 끕니다. 애플리케이션은 요청 URL·본문·헤더를 로그로 남기지 않습니다.
 
-배포는 GitHub `main`과 Cloudflare Workers Builds를 연결합니다. 의존성 버전과 잠금 파일을 고정하고, 배포 전에 구문 검사와 테스트를 실행합니다. 운영 배포 자격 증명은 Cloudflare가 관리하며 저장소에는 넣지 않습니다. 공개 PR 브랜치에 운영 배포를 허용하지 않습니다.
+배포는 GitHub `main`과 Cloudflare Workers Builds를 연결합니다. 의존성 버전과 잠금 파일을 고정하고, 배포 전에 구문 검사·테스트·`npm audit --audit-level=high`를 실행합니다. HIGH 또는 CRITICAL 의존성 취약점이 확인되면 배포를 중단합니다. 운영 배포 자격 증명은 Cloudflare가 관리하며 저장소에는 넣지 않습니다. 공개 PR 브랜치에 운영 배포를 허용하지 않습니다.
 
 ## 제보
 

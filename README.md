@@ -79,14 +79,14 @@ npm run deploy -- --dry-run
 | --- | --- |
 | 저장소 | `hslcrb/hanbom-redirect308` |
 | 운영 브랜치 | `main` |
-| 빌드 명령 | `npm run check && npm run build` |
+| 빌드 명령 | `npm run check && npm run audit && npm run build` |
 | 배포 명령 | `npm run deploy` |
 | Cloudflare CLI | `cf@1.0.0-rc.7`, 잠금 파일 포함 |
 | GitHub Actions | 사용하지 않음 |
 | PR·기타 브랜치 운영 배포 | 사용하지 않음 |
 | `workers.dev`·미리보기 URL | 비활성화 |
 
-빌드가 실패하면 해당 변경을 운영으로 올리지 않습니다. 연결 설정과 재현 방법은 [배포 문서](docs/deployment.md), 실제 빌드·배포 검증 결과는 [개발기](DEVELOPMENT.md)에 남깁니다.
+검사·고위험 의존성 감사·빌드가 실패하면 해당 변경을 운영으로 올리지 않습니다. 연결 설정과 재현 방법은 [배포 문서](docs/deployment.md), 실제 빌드·배포 검증 결과는 [개발기](DEVELOPMENT.md)에 남깁니다.
 
 ## 라이선스와 명칭
 
